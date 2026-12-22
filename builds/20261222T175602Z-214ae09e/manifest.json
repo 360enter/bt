@@ -1,0 +1,132 @@
+{
+ "uuid": "7c5e7c77-04a1-42ee-be3d-c3daf1c13615",
+ "build_id": "7c5e7c77",
+ "created_utc": "2026-12-22T17:56:06Z",
+ "apk": {
+  "package": "vortex.gondola.general",
+  "versionCode": 64117111,
+  "sha256": "154fb2f45862b1d867da4435cb62f931f24e11b756c86def1551f9a3da697e40"
+ },
+ "note": "paths are original in-APK paths",
+ "files": [
+  {
+   "path": "classes.dex",
+   "kind": "dex",
+   "size": 83488,
+   "sha256": "2980c91f193a981f939ba5ea20de2c15e829e587c159564756ec33fbc4ac53f3",
+   "mode": "0444"
+  },
+  {
+   "path": "classes10.dex",
+   "kind": "dex",
+   "size": 362380,
+   "sha256": "94825d5e8d83da7e2dc615b5fa4591aedf77d585edaaec087f8449da57a32b01",
+   "mode": "0444"
+  },
+  {
+   "path": "classes11.dex",
+   "kind": "dex",
+   "size": 441924,
+   "sha256": "f93fa415e8319318275b45547de4dbb98bd341d636aeac59d3b9488d59e626af",
+   "mode": "0444"
+  },
+  {
+   "path": "classes12.dex",
+   "kind": "dex",
+   "size": 484224,
+   "sha256": "7d0c10900081bd2e2fcd6b51c9e60d74953da556d8cd956c3073ff05c01da673",
+   "mode": "0444"
+  },
+  {
+   "path": "classes13.dex",
+   "kind": "dex",
+   "size": 668680,
+   "sha256": "066aa75f54e51036236fdb49eb75ab808d2e5e19b8fa0d6898a698c0b929f35b",
+   "mode": "0444"
+  },
+  {
+   "path": "classes14.dex",
+   "kind": "dex",
+   "size": 502104,
+   "sha256": "990e0681169b038567e1162d46c24b685643050f869cdc9bae3781e090d33135",
+   "mode": "0444"
+  },
+  {
+   "path": "classes15.dex",
+   "kind": "dex",
+   "size": 364412,
+   "sha256": "c073b02f059a76c41fe580ebeec2de6f3e7b25efa98fd9baeae8f5a4af9f5899",
+   "mode": "0444"
+  },
+  {
+   "path": "classes16.dex",
+   "kind": "dex",
+   "size": 412584,
+   "sha256": "4e894366df748cc9055e0268a564c46f28ec0a2b7919a11e893d6fb0b1bccb03",
+   "mode": "0444"
+  },
+  {
+   "path": "classes17.dex",
+   "kind": "dex",
+   "size": 335760,
+   "sha256": "183ed93923ec46d6997fb6375bc24b804d8e076002f6615de68e561c9fca2863",
+   "mode": "0444"
+  },
+  {
+   "path": "classes2.dex",
+   "kind": "dex",
+   "size": 334784,
+   "sha256": "b017f2564a04697f0b1d886b984c4df7113cea5d61cc8fe99f0b5b30e1b64ff8",
+   "mode": "0444"
+  },
+  {
+   "path": "classes3.dex",
+   "kind": "dex",
+   "size": 333392,
+   "sha256": "a6366d1097e5c08482c3ffb7ce4ffb5a183eeb6a092f266439d61acad80eada7",
+   "mode": "0444"
+  },
+  {
+   "path": "classes4.dex",
+   "kind": "dex",
+   "size": 434028,
+   "sha256": "def906a18a23471141cea2df43c3c4f25a9ad03d2789a5f4cde7731a970861a8",
+   "mode": "0444"
+  },
+  {
+   "path": "classes5.dex",
+   "kind": "dex",
+   "size": 347176,
+   "sha256": "b9b9d5376e3aa81f89baba36e8f1bab1a585e1cb2966c6f025806b33f40bb2b5",
+   "mode": "0444"
+  },
+  {
+   "path": "classes6.dex",
+   "kind": "dex",
+   "size": 318836,
+   "sha256": "82588c05d8a1731d1ef99e696b42e9484bd8e983d739f668d632b4311de78181",
+   "mode": "0444"
+  },
+  {
+   "path": "classes7.dex",
+   "kind": "dex",
+   "size": 309728,
+   "sha256": "46c8965222591da5582c89af3a4685fa07c26130a074679a47258c477478cf9d",
+   "mode": "0444"
+  },
+  {
+   "path": "classes8.dex",
+   "kind": "dex",
+   "size": 388264,
+   "sha256": "bf01b04b622fd2748e24156a9500eaa82fab3544d669735e8f17c0308c622306",
+   "mode": "0444"
+  },
+  {
+   "path": "classes9.dex",
+   "kind": "dex",
+   "size": 536700,
+   "sha256": "56dd819cc1bc1bbbc2b11f2c0f7723b3ec5a497afc20580a66b493e15dfe3b72",
+   "mode": "0444"
+  }
+ ]
+}
